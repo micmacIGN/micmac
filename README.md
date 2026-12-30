@@ -21,7 +21,7 @@
 
 
 # Description
-**MicMac** is a free open-source photogrammetric software for 3D reconstruction under development at the National Institute of Geographic and Forestry Information - French Mapping Agency - (**[IGN](https://www.ign.fr/)**) and the National School of Geographic Sciences (**[ENSG](https://ensg.eu/)**) withing the **[LASTIG](https://www.umr-lastig.fr/)** lab. **MicMac** is distributed under **[CECILL-B](LICENSE.md)** license since 2007.
+**MicMac** is a free open-source photogrammetric software for 3D reconstruction under development at the National Institute of Geographic and Forestry Information - French Mapping Agency - (**[IGN](https://www.ign.fr/)**) and the National School of Geographic Sciences (**[ENSG](https://ensg.eu/)**) within the **[LASTIG](https://www.umr-lastig.fr/)** lab. **MicMac** is distributed under **[CECILL-B](LICENSE.md)** license since 2007.
 
 # Prerequisites
 Some external tools need to be present on your system for **MicMac** to run properly:
@@ -170,7 +170,7 @@ Under macOS the installation procedure is as follows:
 	echo 'export PATH=/home/src/micmac/bin:$PATH' >> ~/.zshrc
 	```
 
-## Additionnal notes
+## Additional notes
 
 ### Install Homebrew Package Manager for macOS
 - Open a terminal
